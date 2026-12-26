@@ -1,0 +1,20 @@
+<map id="engineThread" name="engineThread">
+<area shape="rect" id="Node000001" title="The Consumer Thread (The Matching Engine)." alt="" coords="5,173,116,201"/>
+<area shape="rect" id="Node000002" href="$classLOB_1_1OrderBook.html#a068602014f1d217d54eb0de995692619" title="Submits a new order to the book." alt="" coords="173,88,365,116"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,170,219,120,218,125,98,175"/>
+<area shape="rect" id="Node000006" href="$classLOB_1_1OrderBook.html#a21f966e045167a590bd836ebf5024708" title="Cancels an existing order." alt="" coords="164,173,374,201"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="115,185,150,186,145,188,116,190"/>
+<area shape="rect" id="Node000009" href="$classLOB_1_1LockFreeQueue.html#aa7fd96009d64d952ed9860ce26b62e16" title="Pops an item from the queue (Consumer only)." alt="" coords="175,225,362,253"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="116,198,198,220,193,222,116,203"/>
+<area shape="rect" id="Node000003" href="$classLOB_1_1LimitLevel.html#a63e74258213009148d89ae82bb368632" title="Adds an order to the end of the level (Tail)." alt="" coords="426,5,605,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="306,85,421,43,450,37,445,39,423,48,308,90"/>
+<area shape="rect" id="Node000004" href="$classLOB_1_1OrderBook.html#ac34cf922d542706aaeceab813812fcee" title="Helper to find or create a LimitLevel for a specific price." alt="" coords="422,109,608,154"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="365,111,409,118,404,119,366,116"/>
+<area shape="rect" id="Node000005" href="$classLOB_1_1OrderBook.html#a21aabbf51bea4ed638baae23122e79f5" title="The Core Matching Algorithm." alt="" coords="428,57,602,85"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="365,87,416,83,411,85,366,92"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="332,170,409,155,404,156,334,175"/>
+<area shape="rect" id="Node000007" href="$classLOB_1_1LimitLevel.html#a5a7ba805a146a7b293de320502d45c57" title="Checks if the level has no orders." alt="" coords="423,177,607,205"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="374,186,410,189,405,190,375,192"/>
+<area shape="rect" id="Node000008" href="$classLOB_1_1LimitLevel.html#a1df0a6a76e5481b33487feb596f32228" title="Removes a specific order from the level." alt="" coords="424,229,606,257"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="333,199,439,225,433,225,333,204"/>
+</map>

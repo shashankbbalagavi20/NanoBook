@@ -1,0 +1,15 @@
+<map id="src/benchmark.cpp" name="src/benchmark.cpp">
+<area shape="rect" id="Node000001" title="Micro&#45;benchmarks validating the performance gains of the custom memory allocator." alt="" coords="190,5,334,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,189,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="231,35,141,77,139,72,235,32"/>
+<area shape="rect" id="Node000003" href="$Order_8h.html" title="Defines the order structure, serving as the primary node in the Order Book." alt="" coords="213,81,312,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="264,31,265,67,260,64,261,36"/>
+<area shape="rect" id="Node000005" href="$ObjectPool_8h.html" title="Defines a pre&#45;allocated memory pool (Slab Allocator) for fast object management." alt="" coords="336,81,469,109"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="288,31,367,73,361,74,287,36"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="230,157,295,184"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="264,107,265,142,260,139,260,111"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="344,157,407,184"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="400,108,387,144,384,140,395,111"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="430,157,505,184"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="415,107,449,146,444,144,413,112"/>
+</map>

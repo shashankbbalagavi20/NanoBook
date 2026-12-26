@@ -1,0 +1,14 @@
+<map id="LOB::OrderBook::getLimitLevel" name="LOB::OrderBook::getLimitLevel">
+<area shape="rect" id="Node000001" title="Helper to find or create a LimitLevel for a specific price." alt="" coords="524,24,711,68"/>
+<area shape="rect" id="Node000002" href="$classLOB_1_1OrderBook.html#a068602014f1d217d54eb0de995692619" title="Submits a new order to the book." alt="" coords="275,57,467,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="511,57,468,64,468,59,506,57"/>
+<area shape="rect" id="Node000006" href="$classLOB_1_1OrderBook.html#a21f966e045167a590bd836ebf5024708" title="Cancels an existing order." alt="" coords="266,5,476,33"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="506,34,477,33,477,28,511,34"/>
+<area shape="rect" id="Node000003" href="$simulation_8cpp.html#a2faf18160dcccab7600a6634c8998cce" title="The Consumer Thread (The Matching Engine)." alt="" coords="108,5,218,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="295,53,218,36,219,30,301,53"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="136,57,190,85"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="257,71,190,74,190,69,262,71"/>
+<area shape="rect" id="Node000004" href="$simulation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="90,21,61,22,60,17,95,18"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="248,20,219,22,218,17,253,19"/>
+</map>

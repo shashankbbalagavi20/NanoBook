@@ -1,0 +1,7 @@
+<map id="include/LOB/LockFreeQueue.h" name="include/LOB/LockFreeQueue.h">
+<area shape="rect" id="Node000001" title="Defines a lock&#45;free Single&#45;Producer Single&#45;Consumer (SPSC) ring buffer." alt="" coords="5,5,220,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="37,81,100,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,32,86,69,82,66,102,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="123,81,190,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="122,31,144,68,138,67,119,36"/>
+</map>

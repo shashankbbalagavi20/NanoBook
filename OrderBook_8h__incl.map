@@ -1,0 +1,19 @@
+<map id="include/LOB/OrderBook.h" name="include/LOB/OrderBook.h">
+<area shape="rect" id="Node000001" title="Defines the core matching engine logic." alt="" coords="118,5,301,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,56,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,36,71,80,68,75,178,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="80,81,203,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="195,36,166,71,162,68,199,32"/>
+<area shape="rect" id="Node000004" href="$LimitLevel_8h.html" title="Defines the LimitLevel class, representing a price level in the Order Book." alt="" coords="226,81,328,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="222,31,257,69,252,70,221,36"/>
+<area shape="rect" id="Node000007" href="$ObjectPool_8h.html" title="Defines a pre&#45;allocated memory pool (Slab Allocator) for fast object management." alt="" coords="352,81,456,109"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="244,31,358,74,353,76,244,36"/>
+<area shape="rect" id="Node000005" href="$Order_8h.html" title="Defines the order structure, serving as the primary node in the Order Book." alt="" coords="243,157,311,184"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="279,107,280,142,275,140,276,111"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="244,232,310,260"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="279,183,279,218,275,215,275,187"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="354,157,416,184"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="402,107,394,143,390,140,399,111"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="440,157,514,184"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="418,107,456,146,451,145,416,112"/>
+</map>

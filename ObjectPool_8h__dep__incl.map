@@ -1,0 +1,21 @@
+<map id="include/LOB/ObjectPool.h" name="include/LOB/ObjectPool.h">
+<area shape="rect" id="Node000001" title="Defines a pre&#45;allocated memory pool (Slab Allocator) for fast object management." alt="" coords="642,5,826,33"/>
+<area shape="rect" id="Node000002" href="$OrderBook_8h.html" title="Defines the core matching engine logic." alt="" coords="549,81,732,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="708,42,659,83,656,78,703,44"/>
+<area shape="rect" id="Node000010" href="$benchmark_8cpp.html" title="Micro&#45;benchmarks validating the performance gains of the custom memory allocator." alt="" coords="757,81,901,109"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="764,40,815,81,809,80,762,45"/>
+<area shape="rect" id="Node000003" href="$ThreadSafeOrderBook_8h.html" title="A thread&#45;safe wrapper (Decorator) for the standard OrderBook." alt="" coords="5,157,218,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="533,114,229,159,219,161,217,156,228,154,534,108"/>
+<area shape="rect" id="Node000005" href="$OrderBook_8cpp.html" title="Implementation of the core Matching Engine." alt="" coords="241,165,430,193"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="575,114,385,167,384,162,580,112"/>
+<area shape="rect" id="Node000006" href="$latency__benchmark_8cpp.html" title=" " alt="" coords="453,165,652,193"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="618,119,568,167,565,163,613,121"/>
+<area shape="rect" id="Node000007" href="$main_8cpp.html" title="NanoBook CLI &#45; Live Trading Dashboard." alt="" coords="677,165,781,193"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="667,117,718,165,712,164,665,122"/>
+<area shape="rect" id="Node000008" href="$simulation_8cpp.html" title="Demonstration of the Lock&#45;Free Single&#45;Producer Single&#45;Consumer (SPSC) Architecture." alt="" coords="805,165,946,193"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="693,112,841,165,835,165,692,117"/>
+<area shape="rect" id="Node000009" href="$OrderBookTests_8cpp.html" title="Unit Tests for the OrderBook logic using Google Test." alt="" coords="970,165,1157,193"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="725,109,959,154,1001,165,996,165,958,159,725,115"/>
+<area shape="rect" id="Node000004" href="$StressTests_8cpp.html" title="Concurrency and Stability tests for the ThreadSafeOrderBook." alt="" coords="33,249,190,277"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="113,215,114,250,109,248,110,219"/>
+</map>

@@ -1,0 +1,27 @@
+<map id="include/LOB/ThreadSafeOrderBook.h" name="include/LOB/ThreadSafeOrderBook.h">
+<area shape="rect" id="Node000001" title="A thread&#45;safe wrapper (Decorator) for the standard OrderBook." alt="" coords="350,5,562,50"/>
+<area shape="rect" id="Node000002" href="$OrderBook_8h.html" title="Defines the core matching engine logic." alt="" coords="226,98,328,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="406,52,321,93,318,89,411,49"/>
+<area shape="rect" id="Node000011" href="$SpinLock_8h.html" title="Defines a low&#45;latency user&#45;space lock using atomic flags." alt="" coords="410,98,502,126"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="457,48,458,84,453,81,454,53"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="526,98,589,126"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="483,48,532,88,526,88,482,53"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,174,56,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="229,129,72,175,69,171,230,124"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="80,174,203,201"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="251,128,180,168,177,164,255,124"/>
+<area shape="rect" id="Node000005" href="$LimitLevel_8h.html" title="Defines the LimitLevel class, representing a price level in the Order Book." alt="" coords="226,174,328,201"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="278,124,280,159,275,157,276,129"/>
+<area shape="rect" id="Node000008" href="$ObjectPool_8h.html" title="Defines a pre&#45;allocated memory pool (Slab Allocator) for fast object management." alt="" coords="352,174,456,201"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="300,124,371,165,366,166,300,129"/>
+<area shape="rect" id="Node000006" href="$Order_8h.html" title="Defines the order structure, serving as the primary node in the Order Book." alt="" coords="243,249,311,277"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="279,200,280,235,275,232,276,204"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="244,325,310,353"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="279,276,279,311,275,308,275,279"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="354,249,416,277"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="402,200,394,236,390,232,399,204"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="440,249,514,277"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="418,199,456,239,451,238,416,204"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="480,174,546,201"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="467,124,496,162,491,161,465,129"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="LOB::LimitLevel::append" name="LOB::LimitLevel::append">
+<area shape="rect" id="Node000001" title="Adds an order to the end of the level (Tail)." alt="" coords="506,32,686,60"/>
+<area shape="rect" id="Node000002" href="$classLOB_1_1OrderBook.html#a068602014f1d217d54eb0de995692619" title="Submits a new order to the book." alt="" coords="266,32,458,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="488,46,459,48,459,43,493,46"/>
+<area shape="rect" id="Node000003" href="$simulation_8cpp.html#a2faf18160dcccab7600a6634c8998cce" title="The Consumer Thread (The Matching Engine)." alt="" coords="108,5,218,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="248,31,219,29,219,24,253,31"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="136,57,190,85"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="253,60,191,70,190,65,248,60"/>
+<area shape="rect" id="Node000004" href="$simulation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="90,21,61,22,60,17,95,18"/>
+</map>

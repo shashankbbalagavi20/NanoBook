@@ -1,0 +1,17 @@
+<map id="main" name="main">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,144,60,172"/>
+<area shape="rect" id="Node000002" href="$classLOB_1_1OrderBook.html#a068602014f1d217d54eb0de995692619" title="Submits a new order to the book." alt="" coords="109,65,302,93"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="48,142,75,122,106,103,127,97,123,100,109,108,78,126,52,145"/>
+<area shape="rect" id="Node000006" href="$main_8cpp.html#a9d7e8af417b6d543da691e9c0e2f6f9f" title="Clears the console screen using ANSI escape codes." alt="" coords="157,117,254,145"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="59,151,142,139,140,143,61,156"/>
+<area shape="rect" id="Node000007" href="$classLOB_1_1OrderBook.html#a58ee99722bdf21a464dc967806574c23" title="Prints the top levels of the book to the console (Visualization)." alt="" coords="108,169,303,197"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="59,159,95,165,90,168,61,164"/>
+<area shape="rect" id="Node000008" href="$main_8cpp.html#a3c6723761570b4e84dd222b235799bb1" title="Prints the static dashboard header." alt="" coords="156,221,254,249"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="51,169,78,189,109,206,144,221,138,221,107,211,75,193,51,175"/>
+<area shape="rect" id="Node000003" href="$classLOB_1_1LimitLevel.html#a63e74258213009148d89ae82bb368632" title="Adds an order to the end of the level (Tail)." alt="" coords="354,5,534,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="262,62,374,36,369,39,264,67"/>
+<area shape="rect" id="Node000004" href="$classLOB_1_1OrderBook.html#ac34cf922d542706aaeceab813812fcee" title="Helper to find or create a LimitLevel for a specific price." alt="" coords="351,57,537,102"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="301,77,338,78,333,80,303,82"/>
+<area shape="rect" id="Node000005" href="$classLOB_1_1OrderBook.html#a21aabbf51bea4ed638baae23122e79f5" title="The Core Matching Algorithm." alt="" coords="358,125,531,153"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="263,91,374,120,369,122,263,96"/>
+</map>

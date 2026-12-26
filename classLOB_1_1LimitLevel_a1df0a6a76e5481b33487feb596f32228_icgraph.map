@@ -1,0 +1,9 @@
+<map id="LOB::LimitLevel::remove" name="LOB::LimitLevel::remove">
+<area shape="rect" id="Node000001" title="Removes a specific order from the level." alt="" coords="524,5,706,33"/>
+<area shape="rect" id="Node000002" href="$classLOB_1_1OrderBook.html#a21f966e045167a590bd836ebf5024708" title="Cancels an existing order." alt="" coords="266,5,476,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="506,19,477,22,477,17,512,19"/>
+<area shape="rect" id="Node000003" href="$simulation_8cpp.html#a2faf18160dcccab7600a6634c8998cce" title="The Consumer Thread (The Matching Engine)." alt="" coords="108,5,218,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="248,19,219,22,218,17,253,19"/>
+<area shape="rect" id="Node000004" href="$simulation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="90,20,60,22,60,17,95,18"/>
+</map>

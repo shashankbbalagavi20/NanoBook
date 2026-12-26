@@ -1,0 +1,23 @@
+<map id="tests/OrderBookTests.cpp" name="tests/OrderBookTests.cpp">
+<area shape="rect" id="Node000001" title="Unit Tests for the OrderBook logic using Google Test." alt="" coords="50,5,237,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,109,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,36,86,73,82,69,129,31"/>
+<area shape="rect" id="Node000003" href="$OrderBook_8h.html" title="Defines the core matching engine logic." alt="" coords="133,81,328,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="159,31,206,70,201,72,159,36"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="26,157,77,184"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="197,112,92,155,89,151,200,107"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="101,157,224,184"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="220,107,187,147,183,143,216,111"/>
+<area shape="rect" id="Node000006" href="$LimitLevel_8h.html" title="Defines the LimitLevel class, representing a price level in the Order Book." alt="" coords="248,157,349,184"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="243,107,279,145,273,145,242,112"/>
+<area shape="rect" id="Node000009" href="$ObjectPool_8h.html" title="Defines a pre&#45;allocated memory pool (Slab Allocator) for fast object management." alt="" coords="373,157,477,184"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="265,107,379,150,374,152,265,112"/>
+<area shape="rect" id="Node000007" href="$Order_8h.html" title="Defines the order structure, serving as the primary node in the Order Book." alt="" coords="264,232,332,260"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="300,183,301,218,296,215,297,187"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="266,308,331,336"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="300,259,301,294,296,291,296,262"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="375,232,438,260"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="424,183,415,219,411,215,420,187"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="461,232,536,260"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="439,182,477,222,472,221,437,187"/>
+</map>

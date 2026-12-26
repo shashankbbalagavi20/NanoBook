@@ -1,0 +1,7 @@
+<map id="include/LOB/ObjectPool.h" name="include/LOB/ObjectPool.h">
+<area shape="rect" id="Node000001" title="Defines a pre&#45;allocated memory pool (Slab Allocator) for fast object management." alt="" coords="5,5,190,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="21,81,83,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,32,70,69,66,66,87,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="107,81,181,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="107,31,131,68,125,68,105,36"/>
+</map>
