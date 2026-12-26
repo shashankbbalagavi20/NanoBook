@@ -39,10 +39,13 @@ add_executable(NanoBook src/main.cpp ${ENGINE_SOURCES})
 add_executable(NanoBenchmark src/benchmark.cpp)
 target_link_libraries(NanoBenchmark benchmark::benchmark_main)
 
-# 3. Lock-Free Sim (The "Architecture Proof")
+# 3. Order book operation latency percentiles
+add_executable(NanoLatencyBenchmark src/latency_benchmark.cpp ${ENGINE_SOURCES})
+
+# 4. Lock-Free Sim (The "Architecture Proof")
 add_executable(NanoSimulation src/simulation.cpp ${ENGINE_SOURCES})
 
-# 4. Test Suite (The "Reliability Proof")
+# 5. Test Suite (The "Reliability Proof")
 add_executable(NanoTests 
     tests/OrderBookTests.cpp 
     tests/StressTests.cpp 

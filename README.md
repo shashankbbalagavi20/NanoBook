@@ -97,6 +97,22 @@ Validate the latency numbers on your hardware.
 ./NanoBenchmark
 ```
 
+**5. Measure Order Book Latency Percentiles**
+
+Build and run the per-operation latency harness in Release mode:
+```bash
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --target NanoLatencyBenchmark
+./build/NanoLatencyBenchmark --samples 100000
+```
+
+The CSV output reports p50, p99, and p99.9 latency in nanoseconds for `order_add`
+and `order_cancel`. Calls are timed individually; book setup is outside the timed
+region. The cancel benchmark suppresses the engine's console log to avoid terminal
+I/O while retaining the formatting work performed by `cancelOrder`. Percentiles
+use the nearest-rank definition. See [benchmarks/BASELINE.md](benchmarks/BASELINE.md)
+for the recorded baseline and machine details.
+
 # 📂 Project Structure
 ```bash
 ├── include/LOB/        # Header files (The "Interface")
